@@ -103,3 +103,39 @@ body {
   padding-right: 8px;
 }
 
+/* Intro: logo rojo y desintegración al entrar */
+.welcome-logo {
+  width: min(42vw, 230px);
+  height: auto;
+  animation: welcome-in 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+  transition: transform 0.75s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.75s ease, filter 0.75s ease;
+}
+
+.welcome-logo.is-leaving {
+  transform: scale(1.22);
+  opacity: 0;
+  filter: blur(7px) saturate(2.2);
+}
+
+@keyframes welcome-in {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .welcome-logo {
+    animation: none;
+    transition: opacity 0.15s ease;
+  }
+  .welcome-logo.is-leaving {
+    transform: none;
+    filter: none;
+  }
+}
+
