@@ -61,12 +61,12 @@ export function ApplicationModal({
           Postulación Registrada
         </h3>
         <p className="text-xs text-white/60 mt-1">
-          Mensual: respuesta por WhatsApp en menos de 2 horas hábiles, sin llamadas.
+          Respuesta por WhatsApp en menos de 2 horas hábiles.
           <br />
           Sprint: 15 minutos para evaluar encaje.
         </p>
 
-        {/* Resumen del Sistema Mensual */}
+        {/* Resumen del Sprint */}
         <div className="mt-5 p-4 rounded-xl bg-black/70 border border-white/10 space-y-2.5 font-mono text-xs">
           <div className="flex justify-between items-center text-white/60">
             <span>Cliente / WhatsApp:</span>
@@ -84,15 +84,15 @@ export function ApplicationModal({
           )}
           <div className="flex justify-between items-center text-white/60 border-t border-white/06 pt-2">
             <span>Entregables:</span>
-            <span className="text-white font-medium">20 Fotos · 8 Videos</span>
+            <span className="text-white font-medium">20 piezas · 3 de proceso</span>
           </div>
           <div className="flex justify-between items-center text-white/60">
-            <span>Dedicación mensual:</span>
-            <span className="text-white font-medium">3 horas de dedicación al mes</span>
+            <span>Ejecución:</span>
+            <span className="text-white font-medium">14 días, remoto o presencial</span>
           </div>
           <div className="flex justify-between items-center text-white/60">
-            <span>Tiempo a Bóveda:</span>
-            <span className="text-emerald-400 font-semibold">5 días hábiles</span>
+            <span>Entrega:</span>
+            <span className="text-emerald-400 font-semibold">14 días</span>
           </div>
           <div className="flex justify-between items-center text-white/60 border-t border-white/06 pt-2">
             <span>Canal Oficial:</span>
