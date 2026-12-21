@@ -1,0 +1,3 @@
+// Isotipo oficial usado por Navigation, WelcomeIntro y Footer.
+export const TALLER_LOGO_URL =
+  'https://lh3.googleusercontent.com/aida-public/AB6AXuDgRRCMDT5E-N3Z1WxDEPbD_hhQbA_OOWq-QcZHGuzFX_HzEy5X-ocXQR7FOcgI_Dn2BoYjJwE7PwiyKmYMttQkwPgwMqH7hcCm2-2d4qPxSQBk0IcsP18Xg84BayLFgTHYguMa-v6CCJEN9ushr1jXqT_6_gnlvIp__-Ft4IGjONJ0F--LSxabMd6F1uWzWVUyv0mRbW7gHOev_TB4Gw_sjcRSYTOyzKDNKbgvQ8TABHqAoRJK4QnPMUWdFKlcnYen-Q';
